@@ -1,1 +1,1 @@
-Welcome to the crystal.js wiki!
+Welcome to the Crystal.js wiki! This will be the source for all in depth documentation for Crystal.js. 

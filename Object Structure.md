@@ -10,7 +10,7 @@
 
 `crystallized`: An array of `rawForms` that have been "crystallized", i.e. have had corresponding `Form` objects constructed. 
 
-`Prototype`: The Crystal object prototype consists of the several methods. `popCrystalForm()`, `removeCrystalForm(id)`, `addCrystalForm(formEl)`, `getCrystalForm(id)`, `getCrystalField(id, attribute)`, `addCrystalField(id, fieldEl)`, `removeCrystalField(id, attribute), and `setCrystalFieldConfig(id, attribute, string)`. These are detailed further on the ["Methods"](http://https://github.com/cojomojo/Crystal.js/wiki) page.
+`Prototype`: The Crystal object prototype consists of the several methods. `popCrystalForm()`, `removeCrystalForm(id)`, `addCrystalForm(formEl)`, `getCrystalForm(id)`, `getCrystalField(id, attribute)`, `addCrystalField(id, fieldEl)`, `removeCrystalField(id, attribute), and `setCrystalFieldConfig(id, attribute, string)`. These are detailed further on the ["Methods"](https://github.com/cojomojo/Crystal.js/wiki/Methods) page.
 
 # The Form Object
 
@@ -39,7 +39,7 @@
 
 `config`: An objects which consists of the configuration settings. For more information see the Wiki page, [" A Field's Options and Configuration"]().
 
-`Prototype`: `wasActive()`. These are detailed further on the ["Methods"](http://https://github.com/cojomojo/Crystal.js/wiki) page.
+`Prototype`: `wasActive()`. These are detailed further on the ["Methods"](https://github.com/cojomojo/Crystal.js/wiki/Methods) page.
 
 
 

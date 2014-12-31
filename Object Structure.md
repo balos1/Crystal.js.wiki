@@ -6,7 +6,7 @@
 | [ ] crystallized |
 | Prototype |
 
-`rawFroms`: An array of forms that have been stripped down to the raw element from an HTML collection.
+`rawForms`: An array of forms that have been stripped down to the raw element from an HTML collection.
 
 `crystallized`: An array of `rawForms` that have been "crystallized", i.e. have had corresponding `Form` objects constructed. 
 
@@ -25,7 +25,7 @@
 `crystallizedFields`: An object of `CrystalField` objects. (`rawFields` that have had a corresponding `CrystalField` object constructed.
 
 `Prototype`: The Form object prototype consists of a couple useful methods.
-`removeField(attribute)`, and `addField(fieldEl)`.
+`removeField(attribute)`, and `addField(fieldEl)`. These are detailed further on the ["Methods"](http://https://github.com/cojomojo/Crystal.js/wiki) page.
 
 # The CrystalField Object
 |______________CrystalField______________|
@@ -35,8 +35,11 @@
 | Prototype |
 
 
+`defaults`: An object which consists of the default configuration settings. For more information see the Wiki page, ["CrystalField Options and Configuration"]().
 
+`config`: An objects which consists of the configuration settings. For more information see the Wiki page, [" A Field's Options and Configuration"]().
 
+`Prototype`: `wasActive()`. These are detailed further on the ["Methods"](http://https://github.com/cojomojo/Crystal.js/wiki) page.
 
 
 

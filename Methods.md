@@ -1,4 +1,4 @@
-This is a list of all the Crystal.js methods available.
+# This is a list of all the Crystal.js methods available.
 
 | Method |  Params  | Return Value | Description |
 :--------|:---------|:------------:|-------------|
@@ -11,4 +11,6 @@ addCrystalField(id, fieldEl) | the "data-crystal-id" of the form to add to, a ra
 removeCrystalField(id, attribute) |  the "data-crystal-id" of the form element the field belongs to, the "data-crystal" value of the the field element | none | Removes a field from a CrystalForm's `rawFields` and `crystallizedFields` arrays.
 setCrystalFieldConfig(id, attribute, config) |  the "data-crystal-id" of the form element the field belongs to, the "data-crystal" value of the the field element, a [CrystalField config object]() | void | Sets the configurable options of a `CrystalField`
 
+# Some Internal Methods
+These are available for use, but are probably more inconvenient to use than the ones listed above.
 

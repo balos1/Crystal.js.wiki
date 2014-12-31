@@ -10,7 +10,7 @@
 
 `crystallized`: An array of `rawForms` that have been "crystallized", i.e. have had corresponding `Form` objects constructed. 
 
-`Prototype`: The Crystal object prototype consists of the several methods. `popForm()`, `removeForm(id)`, `addForm(formEl)`, `getForm(id)`, `getField(id, attribute)`, and `setFieldConfig(id, attribute, string)`. These are detailed further on the ["Methods"](http://https://github.com/cojomojo/Crystal.js/wiki) page.
+`Prototype`: The Crystal object prototype consists of the several methods. `popCrystalForm()`, `removeCrystalForm(id)`, `addCrystalForm(formEl)`, `getCrystalForm(id)`, `getCrystalField(id, attribute)`, `addCrystalField(id, fieldEl)`, `removeCrystalField(id, attribute), and `setCrystalFieldConfig(id, attribute, string)`. These are detailed further on the ["Methods"](http://https://github.com/cojomojo/Crystal.js/wiki) page.
 
 # The Form Object
 

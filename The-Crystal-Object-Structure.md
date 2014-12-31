@@ -1,1 +1,1 @@
-A Crystal object will be structured like so:![UML Diagram]imgur.com/Cj6vK4i)
+A Crystal object will be structured like so:![UML Diagram](http://i.imgur.com/Cj6vK4i)

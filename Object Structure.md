@@ -37,7 +37,7 @@
 
 `defaults`: An object which consists of the default configuration settings. For more information see the Wiki page, ["CrystalField Options and Configuration"]().
 
-`config`: An objects which consists of the configuration settings. For more information see the Wiki page, [" A Field's Options and Configuration"]().
+`config`: An objects which consists of the configuration settings. For more information see the Wiki page, ["CrystalField Options and Configuration"]().
 
 `Prototype`: `wasActive()`. These are detailed further on the ["Methods"](https://github.com/cojomojo/Crystal.js/wiki/Methods) page.
 

@@ -10,7 +10,7 @@
 
 `crystallized`: An array of `rawForms` that have been "crystallized", i.e. have had corresponding `Form` objects constructed. 
 
-`Prototype`: The Crystal object prototype consists of the several methods. `popCrystalForm()`, `removeCrystalForm(id)`, `addCrystalForm(formEl)`, `getCrystalForm(id)`, `getCrystalField(id, attribute)`, `addCrystalField(id, fieldEl)`, `removeCrystalField(id, attribute), and `setCrystalFieldConfig(id, attribute, string)`. These are detailed further on the ["Methods"](https://github.com/cojomojo/Crystal.js/wiki/Methods) page.
+`Prototype`: The Crystal object prototype consists of the several methods. `popCrystalForm()`, `removeCrystalForm(id)`, `addCrystalForm(formEl)`, `getCrystalForm(id)`, `getCrystalField(id, attribute)`, `addCrystalField(id, fieldEl)`, `removeCrystalField(id, attribute), `setCrystalFieldConfig(id, attribute, string)`, and `selfDestruct()`. These are detailed further on the ["Methods"](https://github.com/cojomojo/Crystal.js/wiki/Methods) page.
 
 # The Form Object
 
@@ -25,7 +25,7 @@
 `crystallizedFields`: An object of `CrystalField` objects. (`rawFields` that have had a corresponding `CrystalField` object constructed.
 
 `Prototype`: The Form object prototype consists of a couple useful methods.
-`removeField(attribute)`, and `addField(fieldEl)`. These are detailed further on the ["Methods"](http://https://github.com/cojomojo/Crystal.js/wiki) page.
+`removeField(attribute)`, `addField(fieldEl)`, and `selfDestruct()`. These are detailed further on the ["Methods"](http://https://github.com/cojomojo/Crystal.js/wiki) page.
 
 # The CrystalField Object
 |______________CrystalField______________|
@@ -39,7 +39,7 @@
 
 `config`: An objects which consists of the configuration settings. For more information see the Wiki page, ["CrystalField Options and Configuration"]().
 
-`Prototype`: `wasActive()`. These are detailed further on the ["Methods"](https://github.com/cojomojo/Crystal.js/wiki/Methods) page.
+`Prototype`: `wasActive()` and `selfDestruct()`. These are detailed further on the ["Methods"](https://github.com/cojomojo/Crystal.js/wiki/Methods) page.
 
 
 

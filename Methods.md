@@ -10,6 +10,7 @@ getCrystalField(id, attribute) | the "data-crystal-id" of the form the field bel
 addCrystalField(id, fieldEl) | the "data-crystal-id" of the form to add to, a raw HTML input/textarea element | none | Add a field to a `CrystalForm`. 
 removeCrystalField(id, attribute) |  the "data-crystal-id" of the form element the field belongs to, the "data-crystal" value of the the field element | none | Removes a field from a CrystalForm's `rawFields` and `crystallizedFields` arrays.
 setCrystalFieldConfig(id, attribute, config) |  the "data-crystal-id" of the form element the field belongs to, the "data-crystal" value of the the field element, a [CrystalField config object]() | void | Sets the configurable options of a `CrystalField`.
+selfDestruct() | none | void | Properly "destroys" a Crystal instance. 
 
 # Some Other Methods
 These are available for use, and are used internally, but are probably more inconvenient to use than the ones listed above.

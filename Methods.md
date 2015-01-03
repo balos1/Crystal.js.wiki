@@ -18,8 +18,7 @@ These are available for use, and are used internally, but are probably more inco
 | Method | Params | Return Value | Description |
 :--------|:-------|:-------------|:------------|
 CrystalForm.removeField(attribute) | the "data-crystal" value of the field element | void | Removes a field from  the `crystallizedFields`  and `rawFields` properties of a `CrystalForm` object
-CrystalForm.addField(fieldEl) | an HTML input/textarea  element | void | Adds a field to `crystallizedFields`and 
-`rawFields` properties of a `CrystalFrom` object.  
+CrystalForm.addField(fieldEl) | an HTML input/textarea  element | void | Adds a field to `crystallizedFields`and `rawFields` properties of a `CrystalFrom` object.  
 CrystalForm.selfDestruct() | none | void | Properly "destroys" a `CrystalForm` instance.
 CrystalField.wasActive() | none | int | Returns how many times an element has been active. 
 CrystalField.selfDestruct() | none | void | Properly "destroys" a `CrystalField` instance.

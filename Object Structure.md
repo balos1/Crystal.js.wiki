@@ -35,9 +35,9 @@
 | Prototype |
 
 
-`defaults`: An object which consists of the default configuration settings. For more information see the Wiki page, ["CrystalField Options and Configuration"]().
+`defaults`: An object which consists of the default configuration settings. For more information see the Wiki page, ["CrystalField Options and Configuration"](https://github.com/cojomojo/Crystal.js/wiki/CrystalField-Options-and-Configuration).
 
-`config`: An objects which consists of the configuration settings. For more information see the Wiki page, ["CrystalField Options and Configuration"]().
+`config`: An objects which consists of the configuration settings. For more information see the Wiki page, ["CrystalField Options and Configuration"](https://github.com/cojomojo/Crystal.js/wiki/CrystalField-Options-and-Configuration).
 
 `Prototype`: `wasActive()` and `selfDestruct()`. These are detailed further on the ["Methods"](https://github.com/cojomojo/Crystal.js/wiki/Methods) page.
 

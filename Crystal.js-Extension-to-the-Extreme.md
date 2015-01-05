@@ -1,0 +1,1 @@
+Crystal.js is extendable by using Javascripts prototypical inheritance methods. 

@@ -39,7 +39,7 @@
 
 `config`: An objects which consists of the configuration settings. For more information see the Wiki page, ["CrystalField Options and Configuration"](https://github.com/cojomojo/Crystal.js/wiki/CrystalField-Options-and-Configuration).
 
-`Prototype`: `wasActive()` and `selfDestruct()`. These are detailed further on the ["Methods"](https://github.com/cojomojo/Crystal.js/wiki/Methods) page.
+`Prototype`: `active()` and `selfDestruct()`. These are detailed further on the ["Methods"](https://github.com/cojomojo/Crystal.js/wiki/Methods) page.
 
 
 
